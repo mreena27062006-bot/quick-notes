@@ -2,7 +2,7 @@
 
 A single-page full-stack note-taking app built with Node.js, Express and vanilla JavaScript.
 
-**Live demo:** https://your-app.onrender.com
+**Live demo:** https://quick-notes-elr6.onrender.com/
 
 ## Features
 - Add a note
@@ -18,7 +18,7 @@ A single-page full-stack note-taking app built with Node.js, Express and vanilla
 | DELETE | /notes/:id | Delete a note by id |
 
 ## Run locally
-1. `git clone https://github.com/yourname/quick-notes.git`
+1. `git clone https://github.com/Mneddula Reena/quick-notes.git`
 2. `cd quick-notes`
 3. `npm install`
 4. `npm start`
